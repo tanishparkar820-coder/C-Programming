@@ -1,0 +1,36 @@
+#include<stdio.h>
+#include<conio.h>
+
+void main()
+{
+    char ch, str[31];
+    int a, b, sum;
+
+    clrscr();
+
+    /* getchar() and putchar() */
+    printf("Enter a character: ");
+    ch = getchar();
+
+    printf("Entered character is: ");
+    putchar(ch);
+    
+    printf("\n\nEnter two integers: ");
+    scanf("%d%d", &a, &b);
+
+    sum = a + b;
+
+    printf("Sum = %d", sum);
+
+    /* Remove leftover newline */
+    getchar();
+
+    /* gets() and puts() */
+    printf("\n\nEnter a sentence: ");
+    gets(str);
+
+    printf("Entered sentence is: ");
+    puts(str);
+
+    getch();
+}
