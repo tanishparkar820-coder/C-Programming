@@ -1,0 +1,25 @@
+#include<stdio.h>
+#include<conio.h>
+
+void multiply(int *n)
+{
+    *n = *n * 5;
+
+    printf("\nValue inside function = %d", *n);
+}
+
+void main()
+{
+    int num;
+
+    clrscr();
+
+    printf("Enter an integer: ");
+    scanf("%d", &num);
+
+    multiply(&num);
+
+    printf("\nValue in main function = %d", num);
+
+    getch();
+}
